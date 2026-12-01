@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# PREVIEW UNIQUEMENT — remplacer avant mise en production.

@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://brothersstudios.fr/</loc>
-    <lastmod>2026-06-12</lastmod>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://brothersstudios.fr/</loc></url>
+  <url><loc>https://brothersstudios.fr/creation-site-internet/</loc></url>
+  <url><loc>https://brothersstudios.fr/reseaux-sociaux/</loc></url>
+  <url><loc>https://brothersstudios.fr/solutions-sur-mesure/</loc></url>
+  <url><loc>https://brothersstudios.fr/photo-identite/</loc></url>
+  <url><loc>https://brothersstudios.fr/realisations/</loc></url>
+  <url><loc>https://brothersstudios.fr/agence/</loc></url>
+  <url><loc>https://brothersstudios.fr/contact/</loc></url>
 </urlset>
